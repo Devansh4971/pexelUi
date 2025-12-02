@@ -1,0 +1,124 @@
+"filename", "language", "JSON", "JSON with Comments", "XML", "Markdown", "JavaScript", "TypeScript JSX", "YAML", "TypeScript", "PostCSS", "comment", "blank", "total"
+"c:\Users\DEV KUMAR\Desktop\pexelui\README.md", "Markdown", 0, 0, 0, 23, 0, 0, 0, 0, 0, 0, 14, 37
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\globals.css", "PostCSS", 0, 0, 0, 0, 0, 0, 0, 0, 22, 0, 5, 27
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\layout.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 30, 0, 0, 0, 0, 5, 35
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 10, 0, 0, 0, 0, 2, 12
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\animated-otp\_components\animated-otp.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 147, 0, 0, 0, 0, 12, 159
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\animated-otp\_components\preview.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 96, 0, 0, 0, 0, 3, 99
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\animated-otp\_components\show-code.ts", "TypeScript", 0, 0, 0, 0, 0, 0, 0, 217, 0, 0, 9, 226
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\animated-otp\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 70, 0, 0, 0, 0, 3, 73
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\security-card\_components\security-card.css", "PostCSS", 0, 0, 0, 0, 0, 0, 0, 0, 36, 0, 3, 39
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\security-card\_components\security-card.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 180, 0, 0, 0, 0, 16, 196
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\security-card\_components\show-code.ts", "TypeScript", 0, 0, 0, 0, 0, 0, 0, 295, 0, 0, 12, 307
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\components\security-card\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 70, 0, 0, 0, 0, 3, 73
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\docs\install-nextjs\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 64, 0, 0, 0, 0, 2, 66
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\docs\install-tailwindcss\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 61, 0, 0, 0, 0, 1, 62
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\docs\introduction\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 62, 0, 0, 0, 0, 1, 63
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\docs\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 60, 0, 0, 0, 0, 2, 62
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\primary\layout.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 38, 0, 0, 0, 0, 1, 39
+"c:\Users\DEV KUMAR\Desktop\pexelui\app\secondary\preview\animated-otp\page.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 65, 0, 0, 0, 0, 3, 68
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\code\codeBlockWrapper.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 51, 0, 0, 0, 0, 5, 56
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\code\codeblock.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 108, 0, 0, 0, 0, 3, 111
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\code\commandBlock.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 77, 0, 0, 0, 0, 6, 83
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\code\componentsource.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 4, 26
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\code\copycode.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 82, 0, 0, 0, 0, 10, 92
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\code\tabs.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 101, 0, 0, 0, 1, 18, 120
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\code\textmorph.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 45, 0, 0, 0, 0, 7, 52
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\cliDependencies.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 16, 0, 0, 0, 0, 3, 19
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\dependencies.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 28, 0, 0, 0, 0, 3, 31
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\mainContentContainer.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 3, 15
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\mainTitle.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 34, 0, 0, 0, 0, 3, 37
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\previewComponentContainer.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 3, 25
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\propsTable.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 64, 0, 0, 0, 0, 4, 68
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\screenNotice.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 3, 22
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\toggleButtonGroup.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 105, 0, 0, 0, 0, 3, 108
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\content\toggleMannualCli.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 69, 0, 0, 0, 0, 3, 72
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\docs\introPage.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 85, 0, 0, 0, 4, 10, 99
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\docs\nextInstallationPage.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 61, 0, 0, 0, 0, 7, 68
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\docs\privacyPolicy.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 120, 0, 0, 0, 8, 8, 136
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\docs\tailwindInstallation.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 99, 0, 0, 0, 1, 3, 103
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\docs\toc.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 122, 0, 0, 0, 9, 9, 140
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\animated-otp.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 135, 0, 0, 0, 0, 11, 146
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\bot-detection.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 136, 0, 0, 0, 0, 8, 144
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\build-components.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 104, 0, 0, 0, 0, 3, 107
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\build-feature.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 52, 0, 0, 0, 0, 2, 54
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\build-with-forgeUI.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 2, 21
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\cli-compatible.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 85, 0, 0, 0, 0, 5, 90
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\component-container.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 40, 0, 0, 0, 0, 3, 43
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\features-block.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 52, 0, 0, 0, 0, 8, 60
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\features-container.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 32, 0, 0, 0, 0, 3, 35
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\localhost.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 13, 0, 0, 0, 0, 2, 15
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\new-next-app.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 94, 0, 0, 0, 0, 12, 106
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\notification-center.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 220, 0, 0, 0, 1, 11, 232
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\features\security-card.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 167, 0, 0, 0, 0, 13, 180
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\grid.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 17, 0, 0, 0, 0, 2, 19
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\logo.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 23, 0, 0, 0, 0, 0, 23
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\maccontrols.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 13, 0, 0, 0, 0, 2, 15
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\motion.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 26, 0, 0, 0, 0, 2, 28
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\nextjs.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 72, 0, 0, 0, 0, 0, 72
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\react.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 18, 0, 0, 0, 0, 1, 19
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\shadcn.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 20, 0, 0, 0, 0, 0, 20
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\icons\tailwindcss.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 20, 0, 0, 0, 0, 2, 22
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\heroBadge.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 37, 0, 0, 0, 0, 3, 40
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\heroButtons.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 23, 0, 0, 0, 0, 3, 26
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\heroSection.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 86, 0, 0, 0, 0, 2, 88
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\landingCta.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 96, 0, 0, 0, 0, 5, 101
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\landingFooter.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 60, 0, 0, 0, 0, 2, 62
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\landingNavbar.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 77, 0, 0, 0, 0, 9, 86
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\landingPage.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 22, 0, 0, 0, 0, 1, 23
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\notFound.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 18, 0, 0, 0, 0, 1, 19
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\primaryItems.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 53, 0, 0, 0, 0, 8, 61
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\landing\techStack.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 167, 0, 0, 0, 0, 9, 176
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\anchor-nav.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 38, 0, 0, 0, 0, 3, 41
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\componentNavigation.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 99, 0, 0, 0, 0, 6, 105
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\documentSearch.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 86, 0, 0, 0, 0, 6, 92
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\footer.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 120, 0, 0, 0, 0, 2, 122
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\lazyShow.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 27, 0, 0, 0, 0, 5, 32
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\livePreview.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 12, 0, 0, 0, 0, 3, 15
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\navbar-drawer.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 84, 0, 0, 0, 0, 7, 91
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\navbar.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 49, 0, 0, 0, 0, 4, 53
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\layout\pageContentSidebar.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 118, 0, 0, 0, 1, 8, 127
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\accordion.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 53, 0, 0, 0, 0, 8, 61
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\anchorSingle.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 76, 0, 0, 0, 0, 6, 82
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\badge.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 31, 0, 0, 0, 0, 5, 36
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\button.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 52, 0, 0, 0, 0, 5, 57
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\card.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 78, 0, 0, 0, 0, 8, 86
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\codeBlock.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 107, 0, 0, 0, 2, 6, 115
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\collapsible.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 28, 0, 0, 0, 0, 5, 33
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\command.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 140, 0, 0, 0, 0, 16, 156
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\dialog.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 109, 0, 0, 0, 0, 13, 122
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\drawer.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 105, 0, 0, 0, 0, 13, 118
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\dropDownMenu.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 182, 0, 0, 0, 0, 18, 200
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\input.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 3, 22
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\label.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 21, 0, 0, 0, 0, 5, 26
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\scrollArea.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 43, 0, 0, 0, 0, 5, 48
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\seperator.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 27, 0, 0, 0, 0, 4, 31
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\sheet.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 125, 0, 0, 0, 0, 15, 140
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\socialButton.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 32, 0, 0, 0, 0, 1, 33
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\sparkles.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 432, 0, 0, 0, 1, 7, 440
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\spotlight.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 56, 0, 0, 0, 0, 2, 58
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\textArea.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 3, 22
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\themeToggle.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 3, 22
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\toast.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 116, 0, 0, 0, 0, 13, 129
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\toaster.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 32, 0, 0, 0, 0, 3, 35
+"c:\Users\DEV KUMAR\Desktop\pexelui\components\ui\tooltip.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 23, 0, 0, 0, 0, 7, 30
+"c:\Users\DEV KUMAR\Desktop\pexelui\contants\index.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 38, 0, 0, 0, 0, 3, 41
+"c:\Users\DEV KUMAR\Desktop\pexelui\eslint.config.mjs", "JavaScript", 0, 0, 0, 0, 14, 0, 0, 0, 0, 2, 3, 19
+"c:\Users\DEV KUMAR\Desktop\pexelui\hooks\use-toast.ts", "TypeScript", 0, 0, 0, 0, 0, 0, 0, 160, 0, 4, 31, 195
+"c:\Users\DEV KUMAR\Desktop\pexelui\hooks\useActiveSection.ts", "TypeScript", 0, 0, 0, 0, 0, 0, 0, 64, 0, 0, 18, 82
+"c:\Users\DEV KUMAR\Desktop\pexelui\hooks\useToast.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 160, 0, 0, 0, 4, 31, 195
+"c:\Users\DEV KUMAR\Desktop\pexelui\lib\getNavigationFeaturedItems.ts", "TypeScript", 0, 0, 0, 0, 0, 0, 0, 12, 0, 0, 4, 16
+"c:\Users\DEV KUMAR\Desktop\pexelui\lib\utils.ts", "TypeScript", 0, 0, 0, 0, 0, 0, 0, 5, 0, 0, 2, 7
+"c:\Users\DEV KUMAR\Desktop\pexelui\next.config.ts", "TypeScript", 0, 0, 0, 0, 0, 0, 0, 4, 0, 1, 3, 8
+"c:\Users\DEV KUMAR\Desktop\pexelui\package.json", "JSON", 52, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 53
+"c:\Users\DEV KUMAR\Desktop\pexelui\pnpm-lock.yaml", "YAML", 0, 0, 0, 0, 0, 0, 4618, 0, 0, 0, 1112, 5730
+"c:\Users\DEV KUMAR\Desktop\pexelui\postcss.config.mjs", "JavaScript", 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 2, 8
+"c:\Users\DEV KUMAR\Desktop\pexelui\provider\provider.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 3, 22
+"c:\Users\DEV KUMAR\Desktop\pexelui\provider\themeProvider.tsx", "TypeScript JSX", 0, 0, 0, 0, 0, 9, 0, 0, 0, 0, 2, 11
+"c:\Users\DEV KUMAR\Desktop\pexelui\public\file.svg", "XML", 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1
+"c:\Users\DEV KUMAR\Desktop\pexelui\public\globe.svg", "XML", 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1
+"c:\Users\DEV KUMAR\Desktop\pexelui\public\next.svg", "XML", 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1
+"c:\Users\DEV KUMAR\Desktop\pexelui\public\vercel.svg", "XML", 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1
+"c:\Users\DEV KUMAR\Desktop\pexelui\public\window.svg", "XML", 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1
+"c:\Users\DEV KUMAR\Desktop\pexelui\tsconfig.json", "JSON with Comments", 0, 34, 0, 0, 0, 0, 0, 0, 0, 0, 1, 35
+"Total", "-", 52, 34, 5, 23, 20, 7076, 4618, 757, 58, 39, 1784, 14466
